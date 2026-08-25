@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="100%" height="100%">
+  <!-- Definitions & Styles -->
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&amp;display=swap');
+      .mono-text {
+        font-family: 'Playfair Display', Georgia, serif;
+        font-weight: 800;
+        font-size: 78px;
+        fill: #111827;
+        letter-spacing: -1px;
+      }
+    </style>
+  </defs>
+
+  <!-- ==================== ICON GROUP (Left) ==================== -->
+  <g id="kumbhnivas-icon" transform="translate(10, 0)">
+    
+    <!-- 1. House Roof & Structure (Black) -->
+    <!-- Left Roof Slant -->
+    <path d="M 105 16 L 24 74 L 38 84 L 105 34 L 172 84 L 186 74 Z" fill="#111827" />
+    
+    <!-- Left Wall Pillar -->
+    <rect x="42" y="80" width="10" height="42" rx="2" fill="#111827" />
+    
+    <!-- Right Wall Pillar -->
+    <rect x="158" y="80" width="10" height="42" rx="2" fill="#111827" />
+    
+    <!-- Window (4 Panes - Black) -->
+    <g id="roof-window" transform="translate(93, 38)">
+      <rect x="0" y="0" width="10" height="10" rx="1" fill="#111827" />
+      <rect x="14" y="0" width="10" height="10" rx="1" fill="#111827" />
+      <rect x="0" y="14" width="10" height="10" rx="1" fill="#111827" />
+      <rect x="14" y="14" width="10" height="10" rx="1" fill="#111827" />
+    </g>
+
+    <!-- 2. Sacred Kalash (Pot) with Diya Flame & Sacred Foliage -->
+    <!-- Mango Leaves / Base collar -->
+    <path d="M 82 86 C 88 78 98 78 105 84 C 112 78 122 78 128 86 C 122 89 114 91 105 91 C 96 91 88 89 82 86 Z" fill="#111827" />
+    
+    <!-- Sacred Flame (Diya / Jyoti) -->
+    <path d="M 105 52 C 109 63 118 73 118 80 C 118 86 112 89 105 89 C 98 89 92 86 92 80 C 92 73 101 63 105 52 Z" fill="#111827" />
+
+    <!-- Kalash Vessel Body -->
+    <path d="M 88 92 C 84 92 80 94 77 98 C 72 105 70 114 74 122 C 78 131 87 136 102 137 C 104 137 106 137 108 137 C 123 136 132 131 136 122 C 140 114 138 105 133 98 C 130 94 126 92 122 92 Z" fill="#111827" />
+    <path d="M 85 90 C 85 88 94 87 105 87 C 116 87 125 88 125 90 C 125 93 116 94 105 94 C 94 94 85 93 85 90 Z" fill="#111827" />
+
+    <!-- 3. River Godavari Flowing Waves -->
+    <!-- Upper Stream Wave -->
+    <path d="M 18 122 C 34 114 55 116 76 127 C 98 139 122 138 144 127 C 162 118 178 117 195 125 C 182 134 162 134 144 140 C 120 148 94 148 72 136 C 52 125 35 125 18 122 Z" fill="#111827" />
+    
+    <!-- Lower Stream Wave -->
+    <path d="M 28 135 C 44 130 62 132 80 142 C 102 153 126 153 148 143 C 166 135 182 136 198 143 C 182 151 164 151 146 155 C 122 161 98 159 78 149 C 58 139 42 140 28 135 Z" fill="#111827" />
+  </g>
+
+  <!-- ==================== BRAND TYPOGRAPHY (Right) ==================== -->
+  <g id="kumbhnivas-text" transform="translate(225, 105)">
+    <text x="0" y="0" class="mono-text">
+      KumbhNivas
+    </text>
+    
+    <!-- Embellished Divider Line under text -->
+    <g transform="translate(0, 20)">
+      <!-- Left hairline -->
+      <line x1="5" y1="0" x2="180" y2="0" stroke="#111827" stroke-width="1.5" stroke-linecap="round" />
+      
+      <!-- Center 3-Petal Floral / Lotus Leaf Motif -->
+      <g transform="translate(195, 0)">
+        <ellipse cx="0" cy="-6" rx="3.5" ry="6" fill="#111827" />
+        <ellipse cx="-6" cy="-2" rx="3.5" ry="5.5" transform="rotate(-40 -6 -2)" fill="#111827" />
+        <ellipse cx="6" cy="-2" rx="3.5" ry="5.5" transform="rotate(40 6 -2)" fill="#111827" />
+        <circle cx="0" cy="0" r="1.5" fill="#111827" />
+      </g>
+      
+      <!-- Right hairline -->
+      <line x1="210" y1="0" x2="385" y2="0" stroke="#111827" stroke-width="1.5" stroke-linecap="round" />
+    </g>
+  </g>
+</svg>

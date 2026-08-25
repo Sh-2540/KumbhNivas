@@ -1,0 +1,22 @@
+{
+  "short_name": "KumbhNivas",
+  "name": "KumbhNivas — Kumbh Mela Stay Booking",
+  "description": "Safe, comfortable, and affordable places to stay during Kumbh Mela and sacred cultural events.",
+  "icons": [
+    {
+      "src": "/icon-192.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icon-512.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#FCFAF7",
+  "theme_color": "#C85A17",
+  "display": "standalone",
+  "orientation": "portrait"
+}
